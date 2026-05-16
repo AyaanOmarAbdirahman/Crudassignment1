@@ -1,0 +1,14 @@
+@page
+@model EditModel
+<h2>Order Update</h2>
+<div>
+    <form method="post">
+        <input type="hidden" asp-for="Order.Id"/>
+        <input type="Text" placeholder="Enter Customer Name" class="form-control" asp-for="Order.CustomerName" />
+        <input type="Text" placeholder="Product Name" class="form-control" asp-for="Order.ProductName" />
+        <input type="Text" placeholder="Quantity" class="form-control" asp-for="Order.Quantity" />
+        <input type="Text" placeholder="Price" class="form-control" asp-for="Order.Price" />
+        <input type="Text" placeholder="Order Date" class="form-control" asp-for="Order.OrderDate" />
+        <button type="Submit" class="btn btn-primary">Save</button>
+    </form>
+</div>

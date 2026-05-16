@@ -1,0 +1,9 @@
+C:\Users\Ayaan\Documents\ASPCRUDAssignment\ASPCRUDAssignment\obj\Debug\net9.0\ASPCRUDAssignment.csproj.AssemblyReference.cache
+C:\Users\Ayaan\Documents\ASPCRUDAssignment\ASPCRUDAssignment\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Ayaan\Documents\ASPCRUDAssignment\ASPCRUDAssignment\obj\Debug\net9.0\ASPCRUDAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayaan\Documents\ASPCRUDAssignment\ASPCRUDAssignment\obj\Debug\net9.0\ASPCRUDAssignment.AssemblyInfoInputs.cache
+C:\Users\Ayaan\Documents\ASPCRUDAssignment\ASPCRUDAssignment\obj\Debug\net9.0\ASPCRUDAssignment.AssemblyInfo.cs
+C:\Users\Ayaan\Documents\ASPCRUDAssignment\ASPCRUDAssignment\obj\Debug\net9.0\ASPCRUDAssignment.csproj.CoreCompileInputs.cache
+C:\Users\Ayaan\Documents\ASPCRUDAssignment\ASPCRUDAssignment\obj\Debug\net9.0\ASPCRUDAssignment.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Ayaan\Documents\ASPCRUDAssignment\ASPCRUDAssignment\obj\Debug\net9.0\ASPCRUDAssignment.RazorAssemblyInfo.cache
+C:\Users\Ayaan\Documents\ASPCRUDAssignment\ASPCRUDAssignment\obj\Debug\net9.0\ASPCRUDAssignment.RazorAssemblyInfo.cs
